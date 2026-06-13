@@ -1,0 +1,38 @@
+# Prompts — IGR
+
+Registro de los prompts utilizados durante el desarrollo del proyecto.
+
+## Prompt 1:
+
+Agent: Claude Code - Sonnet 4.6
+
+### Request:
+
+Quiero preparar este proyecto para poder ejecutar tests unitarios desde consola usando el comando pnpm test. Recuerda que el código está escrito en Typescript. La mejor opción es utilizar ts-jest.
+
+Basándote en estas dos guias:
+
+- https://jestjs.io/docs/getting-started
+- https://medium.com/@angelygranados/c%C3%B3mo-empezar-a-hacer-unit-testing-con-jest-gu%C3%ADa-b%C3%A1sica-ca6d9654672
+
+¿Me informas de los pasos a realizar? Si me falta algún fichero para que funcione el sistema de tests crealo. Creame un README.md con todo lo necesario para instalar dependencias y ejecutar los tests unitarios.
+
+### Response:
+
+Se ha generado un fichero **REAME.md** con los requisitos previos y los pasos para arrancar los tests unitarios. También se ha añadido el fichero **jest.config.js** para las configuraciones de jest.
+
+</br>
+
+## Prompt 2:
+
+Agent: Claude Code - Sonnet 4.6
+
+### Request:
+
+Como experto Product Owner analiza el codigo de la carpeta backend y añade un fichero CLAUDE.md en la raíz del proyecto con la descripción de las funcionalidades principales de dicho backend y el stack tecnológico.
+
+### Response:
+
+Se ha generado un fichero **CLAUDE.md** con las funcionalidades principales para el proyecto, el stack tecnológico y la arquitectura.
+
+</br>
