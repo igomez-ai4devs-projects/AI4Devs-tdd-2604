@@ -78,3 +78,17 @@ Añade en CLAUDE.md que se quiere utilizar la técnica Fake It, cuyos pasos son 
 Se ha añadido en CLAUDE.md el apartado: Técnica "Fake It" (con Triangulación)
 
 </br>
+
+## Prompt 5:
+
+Agent: Claude Code - Sonnet 4.6
+
+### Request:
+
+Como experto Analista de Software y Product Owner generame las historias de usuario de 'Alta de candidatos'.
+
+### Response:
+
+Se ha añadido el fichero "docs/user-stories-candidate-registration.md" con las historias de usuario de Alta de Candidatos.
+
+</br>
