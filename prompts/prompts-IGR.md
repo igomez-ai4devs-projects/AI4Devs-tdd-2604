@@ -56,3 +56,25 @@ Quiero seguir TDD en el desarrollo. Añade en CLAUDE.md las reglas del ciclo Red
 Se ha añadido en CLAUDE.md el apartado: Reglas de desarrollo — TDD (Red → Green → Refactor)
 
 </br>
+
+## Prompt 4:
+
+Agent: Claude Code - Sonnet 4.6
+
+### Request:
+
+Añade en CLAUDE.md que se quiere utilizar la técnica Fake It, cuyos pasos son los siguientes:
+
+1. Tú escribes el test (defines el comportamiento esperado). Puedes pedir ayuda a la IA para redactarlo, pero la revisión es tuya.
+
+2. Pides a la IA la implementación mínima (el "Fake It"). La IA generará código con valores hardcodeados — exactamente el patrón que buscas.
+
+3. Añades un segundo test para forzar la generalización (Triangulation). La IA ya no puede hardcodear; se ve forzada a derivar una estructura real.
+
+4. Refactorizas hacia producción manteniendo todos los tests verdes.
+
+### Response:
+
+Se ha añadido en CLAUDE.md el apartado: Técnica "Fake It" (con Triangulación)
+
+</br>

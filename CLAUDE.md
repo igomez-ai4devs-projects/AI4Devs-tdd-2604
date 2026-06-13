@@ -22,6 +22,15 @@ Reglas concretas:
 - **Nunca modifiques tests existentes** sin aprobación explícita.
 - **Un test a la vez**, con **commits frecuentes**.
 
+### Técnica "Fake It" (con Triangulación)
+
+Para desarrollar bajo TDD se utiliza la técnica **Fake It** siguiendo estos pasos:
+
+1. **Escribir el test** — el desarrollador define el comportamiento esperado. Se puede pedir ayuda a la IA para redactarlo, pero **la revisión es del desarrollador**.
+2. **Implementación mínima (el "Fake It")** — se pide a la IA la implementación mínima. La IA generará código con **valores hardcodeados**, exactamente el patrón buscado.
+3. **Segundo test para forzar la generalización (Triangulation)** — al añadir un segundo test, la IA ya **no puede hardcodear** y se ve forzada a **derivar una estructura real**.
+4. **Refactorizar hacia producción** manteniendo **todos los tests en verde**.
+
 ## Stack tecnológico
 
 - **Lenguaje:** TypeScript
