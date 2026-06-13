@@ -36,3 +36,23 @@ Como experto Product Owner analiza el codigo de la carpeta backend y añade un f
 Se ha generado un fichero **CLAUDE.md** con las funcionalidades principales para el proyecto, el stack tecnológico y la arquitectura.
 
 </br>
+
+## Prompt 3:
+
+Agent: Claude Code - Sonnet 4.6
+
+### Request:
+
+Quiero seguir TDD en el desarrollo. Añade en CLAUDE.md las reglas del ciclo Red-Green-Refactor. Estas son las reglas concretas que debes guardar en CLAUDE.md para los siguientes prompts:
+
+- Sigue siempre el ciclo TDD: Red → Green → Refactor
+- Escribe el test más simple que falle primero
+- Implementa solo el código mínimo para pasar el test (puedes hardcodear — Fake It)
+- Nunca modifiques tests existentes sin aprobación explícita
+- Un test a la vez, commits frecuentes
+
+### Response:
+
+Se ha añadido en CLAUDE.md el apartado: Reglas de desarrollo — TDD (Red → Green → Refactor)
+
+</br>

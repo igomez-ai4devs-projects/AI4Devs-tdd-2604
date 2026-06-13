@@ -4,6 +4,24 @@
 
 Este backend es el núcleo de un **sistema de seguimiento de candidatos (ATS — Applicant Tracking System)** llamado **LTI**. Su propósito es permitir que un equipo de reclutamiento **registre y gestione candidatos** junto con toda la información relevante de su perfil profesional: datos personales, formación académica, experiencia laboral y currículum (CV).
 
+## Reglas de desarrollo — TDD (Red → Green → Refactor)
+
+> **Estas reglas son de obligado cumplimiento en todos los prompts y desarrollos sobre este proyecto.**
+
+El desarrollo sigue **Test-Driven Development** mediante el ciclo **Red → Green → Refactor**:
+
+1. 🔴 **Red** — escribe el **test más simple que falle** primero.
+2. 🟢 **Green** — implementa **solo el código mínimo** necesario para que el test pase (se permite hardcodear el valor — técnica *Fake It*).
+3. ♻️ **Refactor** — mejora el código sin cambiar su comportamiento, manteniendo los tests en verde.
+
+Reglas concretas:
+
+- **Sigue siempre** el ciclo TDD: Red → Green → Refactor.
+- Escribe **el test más simple que falle** primero.
+- Implementa **solo el código mínimo** para pasar el test (puedes hardcodear — *Fake It*).
+- **Nunca modifiques tests existentes** sin aprobación explícita.
+- **Un test a la vez**, con **commits frecuentes**.
+
 ## Stack tecnológico
 
 - **Lenguaje:** TypeScript
